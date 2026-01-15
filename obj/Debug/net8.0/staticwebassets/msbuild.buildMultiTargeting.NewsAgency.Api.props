@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/NewsAgency.Api.props" />
-</Project>
